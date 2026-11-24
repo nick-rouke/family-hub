@@ -148,7 +148,7 @@ Developer settings → Fine-grained tokens, read-only access to `family-hub`).
 Once the repo is public, no token is needed:
 
 ```sh
-git clone https://github.com/Billy13ean/family-hub.git ~/family-hub
+git clone https://github.com/nick-rouke/family-hub.git ~/family-hub
 ```
 
 ### 6. Give Terminal its permissions (inside the hub's Mac)
